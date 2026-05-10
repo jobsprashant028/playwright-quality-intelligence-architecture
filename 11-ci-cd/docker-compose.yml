@@ -1,0 +1,7 @@
+services:
+  playwright:
+    image: mcr.microsoft.com/playwright:latest
+    working_dir: /work
+    volumes:
+      - .:/work
+    command: npm test

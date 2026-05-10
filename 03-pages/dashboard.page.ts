@@ -1,0 +1,7 @@
+import type { Page } from '@playwright/test';
+import { expect } from '@playwright/test';
+
+export class DashboardPage {
+  constructor(private readonly page: Page) {}
+  async expectLoaded() { await expect(this.page.getByRole('heading', { name: /dashboard/i })).toBeVisible(); }
+}
